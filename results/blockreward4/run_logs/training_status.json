@@ -1,0 +1,105 @@
+{
+    "BlackAgent": {
+        "checkpoints": [
+            {
+                "steps": 499998,
+                "file_path": "results\\blockreward4\\BlackAgent\\BlackAgent-499998.onnx",
+                "reward": 2.2611110672630645,
+                "creation_time": 1742771832.1060786,
+                "auxillary_file_paths": [
+                    "results\\blockreward4\\BlackAgent\\BlackAgent-499998.pt"
+                ]
+            },
+            {
+                "steps": 999995,
+                "file_path": "results\\blockreward4\\BlackAgent\\BlackAgent-999995.onnx",
+                "reward": 2.5999999046325684,
+                "creation_time": 1742773919.1152918,
+                "auxillary_file_paths": [
+                    "results\\blockreward4\\BlackAgent\\BlackAgent-999995.pt"
+                ]
+            },
+            {
+                "steps": 1250713,
+                "file_path": "results\\blockreward4\\BlackAgent\\BlackAgent-1250713.onnx",
+                "reward": 2.5999999046325684,
+                "creation_time": 1742774974.685963,
+                "auxillary_file_paths": [
+                    "results\\blockreward4\\BlackAgent\\BlackAgent-1250713.pt"
+                ]
+            },
+            {
+                "steps": 1255865,
+                "file_path": "results\\blockreward4\\BlackAgent\\BlackAgent-1255865.onnx",
+                "reward": null,
+                "creation_time": 1742775193.8292792,
+                "auxillary_file_paths": [
+                    "results\\blockreward4\\BlackAgent\\BlackAgent-1255865.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1255865,
+            "file_path": "results\\blockreward4\\BlackAgent.onnx",
+            "reward": null,
+            "creation_time": 1742775193.8292792,
+            "auxillary_file_paths": [
+                "results\\blockreward4\\BlackAgent\\BlackAgent-1255865.pt"
+            ]
+        }
+    },
+    "WhiteAgent": {
+        "checkpoints": [
+            {
+                "steps": 499903,
+                "file_path": "results\\blockreward4\\WhiteAgent\\WhiteAgent-499903.onnx",
+                "reward": 0.2183999490737915,
+                "creation_time": 1742771980.0808518,
+                "auxillary_file_paths": [
+                    "results\\blockreward4\\WhiteAgent\\WhiteAgent-499903.pt"
+                ]
+            },
+            {
+                "steps": 999997,
+                "file_path": "results\\blockreward4\\WhiteAgent\\WhiteAgent-999997.onnx",
+                "reward": -0.521642012171226,
+                "creation_time": 1742774370.6366804,
+                "auxillary_file_paths": [
+                    "results\\blockreward4\\WhiteAgent\\WhiteAgent-999997.pt"
+                ]
+            },
+            {
+                "steps": 1125083,
+                "file_path": "results\\blockreward4\\WhiteAgent\\WhiteAgent-1125083.onnx",
+                "reward": -0.5200001001358032,
+                "creation_time": 1742774974.7439642,
+                "auxillary_file_paths": [
+                    "results\\blockreward4\\WhiteAgent\\WhiteAgent-1125083.pt"
+                ]
+            },
+            {
+                "steps": 1129591,
+                "file_path": "results\\blockreward4\\WhiteAgent\\WhiteAgent-1129591.onnx",
+                "reward": -0.5200001001358032,
+                "creation_time": 1742775193.8792806,
+                "auxillary_file_paths": [
+                    "results\\blockreward4\\WhiteAgent\\WhiteAgent-1129591.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1129591,
+            "file_path": "results\\blockreward4\\WhiteAgent.onnx",
+            "reward": -0.5200001001358032,
+            "creation_time": 1742775193.8792806,
+            "auxillary_file_paths": [
+                "results\\blockreward4\\WhiteAgent\\WhiteAgent-1129591.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.6.0+cpu"
+    }
+}

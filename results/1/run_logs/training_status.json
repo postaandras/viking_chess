@@ -1,0 +1,51 @@
+{
+    "WhiteAgent": {
+        "checkpoints": [
+            {
+                "steps": 1537,
+                "file_path": "results\\1\\WhiteAgent\\WhiteAgent-1537.onnx",
+                "reward": -0.5999999890724818,
+                "creation_time": 1741805734.6717823,
+                "auxillary_file_paths": [
+                    "results\\1\\WhiteAgent\\WhiteAgent-1537.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1537,
+            "file_path": "results\\1\\WhiteAgent.onnx",
+            "reward": -0.5999999890724818,
+            "creation_time": 1741805734.6717823,
+            "auxillary_file_paths": [
+                "results\\1\\WhiteAgent\\WhiteAgent-1537.pt"
+            ]
+        }
+    },
+    "BlackAgent": {
+        "checkpoints": [
+            {
+                "steps": 1555,
+                "file_path": "results\\1\\BlackAgent\\BlackAgent-1555.onnx",
+                "reward": 1.2000000029802322,
+                "creation_time": 1741805734.7394204,
+                "auxillary_file_paths": [
+                    "results\\1\\BlackAgent\\BlackAgent-1555.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1555,
+            "file_path": "results\\1\\BlackAgent.onnx",
+            "reward": 1.2000000029802322,
+            "creation_time": 1741805734.7394204,
+            "auxillary_file_paths": [
+                "results\\1\\BlackAgent\\BlackAgent-1555.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

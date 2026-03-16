@@ -1,0 +1,105 @@
+{
+    "BlackAgent": {
+        "checkpoints": [
+            {
+                "steps": 68902,
+                "file_path": "results\\dumbblacktest\\BlackAgent\\BlackAgent-68902.onnx",
+                "reward": 0.0,
+                "creation_time": 1742898683.3816707,
+                "auxillary_file_paths": [
+                    "results\\dumbblacktest\\BlackAgent\\BlackAgent-68902.pt"
+                ]
+            },
+            {
+                "steps": 415938,
+                "file_path": "results\\dumbblacktest\\BlackAgent\\BlackAgent-415938.onnx",
+                "reward": 0.0,
+                "creation_time": 1742899971.6356182,
+                "auxillary_file_paths": [
+                    "results\\dumbblacktest\\BlackAgent\\BlackAgent-415938.pt"
+                ]
+            },
+            {
+                "steps": 499965,
+                "file_path": "results\\dumbblacktest\\BlackAgent\\BlackAgent-499965.onnx",
+                "reward": 0.0,
+                "creation_time": 1742900311.029967,
+                "auxillary_file_paths": [
+                    "results\\dumbblacktest\\BlackAgent\\BlackAgent-499965.pt"
+                ]
+            },
+            {
+                "steps": 752984,
+                "file_path": "results\\dumbblacktest\\BlackAgent\\BlackAgent-752984.onnx",
+                "reward": null,
+                "creation_time": 1742901318.63317,
+                "auxillary_file_paths": [
+                    "results\\dumbblacktest\\BlackAgent\\BlackAgent-752984.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 752984,
+            "file_path": "results\\dumbblacktest\\BlackAgent.onnx",
+            "reward": null,
+            "creation_time": 1742901318.63317,
+            "auxillary_file_paths": [
+                "results\\dumbblacktest\\BlackAgent\\BlackAgent-752984.pt"
+            ]
+        }
+    },
+    "WhiteAgent": {
+        "checkpoints": [
+            {
+                "steps": 68636,
+                "file_path": "results\\dumbblacktest\\WhiteAgent\\WhiteAgent-68636.onnx",
+                "reward": 0.7323943661971831,
+                "creation_time": 1742898683.4276707,
+                "auxillary_file_paths": [
+                    "results\\dumbblacktest\\WhiteAgent\\WhiteAgent-68636.pt"
+                ]
+            },
+            {
+                "steps": 412411,
+                "file_path": "results\\dumbblacktest\\WhiteAgent\\WhiteAgent-412411.onnx",
+                "reward": 0.6426332288401254,
+                "creation_time": 1742899971.6836185,
+                "auxillary_file_paths": [
+                    "results\\dumbblacktest\\WhiteAgent\\WhiteAgent-412411.pt"
+                ]
+            },
+            {
+                "steps": 499989,
+                "file_path": "results\\dumbblacktest\\WhiteAgent\\WhiteAgent-499989.onnx",
+                "reward": 0.5517241379310345,
+                "creation_time": 1742900326.5730212,
+                "auxillary_file_paths": [
+                    "results\\dumbblacktest\\WhiteAgent\\WhiteAgent-499989.pt"
+                ]
+            },
+            {
+                "steps": 746680,
+                "file_path": "results\\dumbblacktest\\WhiteAgent\\WhiteAgent-746680.onnx",
+                "reward": 0.5450643776824035,
+                "creation_time": 1742901318.5911708,
+                "auxillary_file_paths": [
+                    "results\\dumbblacktest\\WhiteAgent\\WhiteAgent-746680.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 746680,
+            "file_path": "results\\dumbblacktest\\WhiteAgent.onnx",
+            "reward": 0.5450643776824035,
+            "creation_time": 1742901318.5911708,
+            "auxillary_file_paths": [
+                "results\\dumbblacktest\\WhiteAgent\\WhiteAgent-746680.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.6.0+cpu"
+    }
+}

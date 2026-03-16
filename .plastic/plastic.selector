@@ -1,0 +1,4 @@
+repository "Viking chess fr@Posta_Andras@cloud"
+  path "/"
+    br "/main"
+    co "/main"

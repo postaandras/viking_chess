@@ -1,0 +1,47 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1742906906",
+        "python_version": "3.10.12 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 19:01:18) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\user\\miniconda3\\envs\\mlagents\\Scripts\\mlagents-learn config/trainer_config.yaml --run-id=dumbblacktest --resume",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.6.0+cpu",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1742906911"
+    },
+    "total": 4.838411999982782,
+    "count": 1,
+    "self": 0.011098800110630691,
+    "children": {
+        "run_training.setup": {
+            "total": 0.08959469990804791,
+            "count": 1,
+            "self": 0.08959469990804791
+        },
+        "TrainerController.start_learning": {
+            "total": 4.737718499964103,
+            "count": 1,
+            "self": 0.0003698999062180519,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 4.737337999977171,
+                    "count": 1,
+                    "self": 4.737337999977171
+                },
+                "trainer_threads": {
+                    "total": 1.200009137392044e-06,
+                    "count": 1,
+                    "self": 1.200009137392044e-06
+                },
+                "TrainerController._save_models": {
+                    "total": 9.400071576237679e-06,
+                    "count": 1,
+                    "self": 9.400071576237679e-06
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,105 @@
+{
+    "BlackAgent": {
+        "checkpoints": [
+            {
+                "steps": 499957,
+                "file_path": "results\\test6-victoryrewardblack4\\BlackAgent\\BlackAgent-499957.onnx",
+                "reward": 0.0,
+                "creation_time": 1742673426.3719075,
+                "auxillary_file_paths": [
+                    "results\\test6-victoryrewardblack4\\BlackAgent\\BlackAgent-499957.pt"
+                ]
+            },
+            {
+                "steps": 658504,
+                "file_path": "results\\test6-victoryrewardblack4\\BlackAgent\\BlackAgent-658504.onnx",
+                "reward": 0.0,
+                "creation_time": 1742673936.234891,
+                "auxillary_file_paths": [
+                    "results\\test6-victoryrewardblack4\\BlackAgent\\BlackAgent-658504.pt"
+                ]
+            },
+            {
+                "steps": 999998,
+                "file_path": "results\\test6-victoryrewardblack4\\BlackAgent\\BlackAgent-999998.onnx",
+                "reward": 0.9446606139213143,
+                "creation_time": 1742675113.4964113,
+                "auxillary_file_paths": [
+                    "results\\test6-victoryrewardblack4\\BlackAgent\\BlackAgent-999998.pt"
+                ]
+            },
+            {
+                "steps": 1091466,
+                "file_path": "results\\test6-victoryrewardblack4\\BlackAgent\\BlackAgent-1091466.onnx",
+                "reward": 0.9574468085106383,
+                "creation_time": 1742675459.777086,
+                "auxillary_file_paths": [
+                    "results\\test6-victoryrewardblack4\\BlackAgent\\BlackAgent-1091466.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1091466,
+            "file_path": "results\\test6-victoryrewardblack4\\BlackAgent.onnx",
+            "reward": 0.9574468085106383,
+            "creation_time": 1742675459.777086,
+            "auxillary_file_paths": [
+                "results\\test6-victoryrewardblack4\\BlackAgent\\BlackAgent-1091466.pt"
+            ]
+        }
+    },
+    "WhiteAgent": {
+        "checkpoints": [
+            {
+                "steps": 499960,
+                "file_path": "results\\test6-victoryrewardblack4\\WhiteAgent\\WhiteAgent-499960.onnx",
+                "reward": 2.9551675732575315,
+                "creation_time": 1742673431.8265257,
+                "auxillary_file_paths": [
+                    "results\\test6-victoryrewardblack4\\WhiteAgent\\WhiteAgent-499960.pt"
+                ]
+            },
+            {
+                "steps": 656304,
+                "file_path": "results\\test6-victoryrewardblack4\\WhiteAgent\\WhiteAgent-656304.onnx",
+                "reward": 3.179007263457189,
+                "creation_time": 1742673936.289656,
+                "auxillary_file_paths": [
+                    "results\\test6-victoryrewardblack4\\WhiteAgent\\WhiteAgent-656304.pt"
+                ]
+            },
+            {
+                "steps": 999998,
+                "file_path": "results\\test6-victoryrewardblack4\\WhiteAgent\\WhiteAgent-999998.onnx",
+                "reward": 0.7125894120583248,
+                "creation_time": 1742675196.7376533,
+                "auxillary_file_paths": [
+                    "results\\test6-victoryrewardblack4\\WhiteAgent\\WhiteAgent-999998.pt"
+                ]
+            },
+            {
+                "steps": 1055461,
+                "file_path": "results\\test6-victoryrewardblack4\\WhiteAgent\\WhiteAgent-1055461.onnx",
+                "reward": 0.7090739777089151,
+                "creation_time": 1742675459.7310858,
+                "auxillary_file_paths": [
+                    "results\\test6-victoryrewardblack4\\WhiteAgent\\WhiteAgent-1055461.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1055461,
+            "file_path": "results\\test6-victoryrewardblack4\\WhiteAgent.onnx",
+            "reward": 0.7090739777089151,
+            "creation_time": 1742675459.7310858,
+            "auxillary_file_paths": [
+                "results\\test6-victoryrewardblack4\\WhiteAgent\\WhiteAgent-1055461.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.6.0+cpu"
+    }
+}
